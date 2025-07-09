@@ -1,6 +1,8 @@
 # Kobo and KOReader
 
-One user's journey.
+One user's journey.  
+
+At time of writing, this is all based on KOReader [v2025.04](https://github.com/koreader/koreader/releases/tag/v2025.04) as helpfully packaged by NiLuJe for [One-Click Install Packages](https://www.mobileread.com/forums/showthread.php?t=314220).
 
 ## Motivation:
 
