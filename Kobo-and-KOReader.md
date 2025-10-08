@@ -135,13 +135,13 @@ In retrospect, I wished I'd used `{uuid}` instead. `{uid}` is only unique to eac
 
 #### KOReader Settings / Features
 
-Manually starting an 'extract and cache book information' took a long time--hours worth.  Is it worth while?  Yes, because it speeds up title/author sorts on the directory or connected collections from tens of minutes to tens of seconds.
+Manually starting an 'extract and cache book information' took a long time--hours worth.  Is it worth while?  Yes, because it speeds up title/author sorts on the directory or connected collections from tens of minutes to tens of seconds.  _Update:_ After adding `2-reader-filemanager-home.lua`, I basically never open the directory of books, so I only ever did this once.
 
 **Koreader Profiles:** Useful for many, many things.  I used these to create my own menus and preferred 'Small' and 'Large' font presets for reading with and without glasses on.
 
 **Warning:** There's a feature to create a New Profile with 'current book settings'.  That gets ~20 font and appearance settings.  I found it easier to make my own 'Base' appearance Profile that my 'Large' and 'Small' Profiles call first.  Then changes to 'Base' affect both 'Large' and 'Small'.
 
-**Warning:** New KOReader 'Profiles' end up at the *bottom* of Action list until after KOReader is restarted, then they appear alphabetically.  I spent a long time baffled why my new Profiles didn't appear to be created.
+~~**Warning:** New KOReader 'Profiles' end up at the *bottom* of Action list until after KOReader is restarted, then they appear alphabetically.  I spent a long time baffled why my new Profiles didn't appear to be created.~~  _Update:_ Fixed in KOReader 2025.08.
 
 **Wi-Fi:** Wi-Fi has to be abled in Kobo Native (aka Nickel) before you can turn it on in KOReader.
 
