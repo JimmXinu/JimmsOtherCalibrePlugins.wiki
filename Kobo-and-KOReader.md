@@ -2,7 +2,7 @@
 
 One user's journey.  
 
-At time of writing, this is all based on KOReader [v2025.04](https://github.com/koreader/koreader/releases/tag/v2025.04) as helpfully packaged by NiLuJe for [One-Click Install Packages](https://www.mobileread.com/forums/showthread.php?t=314220).
+I'm now using [KOReader v2025.08](https://github.com/koreader/koreader/releases/tag/v2025.08).  This was originally written for [KOReader v2025.04](https://github.com/koreader/koreader/releases/tag/v2025.04) as helpfully packaged by NiLuJe for [One-Click Install Packages](https://www.mobileread.com/forums/showthread.php?t=314220)
 
 ## Motivation:
 
